@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Whetstone Academy is a welcoming school where students learn, lead, and belong.">
+    <title>Whetstone Academy | Learn. Lead. Belong.</title>
+    <style>
+        :root{--maroon:#70283b;--navy:#172b4d;--ink:#202b3a;--muted:#667085;--cream:#f8f6f4;--gold:#e8bd73}
+        *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font:16px/1.6 "Segoe UI",Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+        .top{background:var(--navy);color:#eaf0f8;font-size:.82rem;padding:7px 0}.top .wrap{display:flex;justify-content:space-between;gap:12px}.top a{color:white}
+        header{position:sticky;top:0;z-index:3;background:white;border-bottom:1px solid #e9ebef}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;color:var(--navy);font:bold 1.05rem Georgia,serif}.crest{display:grid;place-items:center;width:42px;height:46px;color:white;background:var(--maroon);clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%);font-size:1.2rem}.brand small{display:block;color:var(--muted);font:700 .62rem Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-top:4px}.links{display:flex;align-items:center;gap:26px;font-size:.92rem;font-weight:600}.links>a:not(.btn):hover{color:var(--maroon)}.menu-toggle{display:none}
+        .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:4px;background:var(--maroon);color:#fff;font-weight:700}.btn:hover{background:#511b2b}.btn.light{background:transparent;border:1px solid #fff}.btn.light:hover{background:#ffffff1a}
+        .hero{position:relative;min-height:555px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(16,34,61,.96),rgba(16,34,61,.79) 52%,rgba(16,34,61,.26)),url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1800&q=85') center/cover}.hero-copy{max-width:640px;padding:82px 0}.eyebrow{color:var(--gold);font-size:.76rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.hero h1{margin:16px 0;font:700 clamp(2.8rem,6vw,5rem)/1.04 Georgia,serif;letter-spacing:-.04em}.hero p{max-width:540px;margin:0;color:#e4e9f1;font-size:1.1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.promise{margin-top:34px;color:#e4e9f1;font-size:.9rem}.promise strong{color:white}
+        .intro{padding:68px 0;background:var(--cream)}.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}h2{margin:10px 0 15px;color:var(--navy);font:700 clamp(2rem,4vw,3rem)/1.12 Georgia,serif;letter-spacing:-.03em}.intro p,.lead{color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:22px}.stat{border-left:3px solid var(--maroon);padding-left:15px}.stat strong{display:block;color:var(--navy);font:700 1.9rem Georgia,serif}.stat span{color:var(--muted);font-size:.88rem}
+        .programs{padding:78px 0}.heading{max-width:650px;margin-bottom:32px}.heading .eyebrow{color:var(--maroon)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{padding:26px;border:1px solid #e7e9ed;border-radius:6px;box-shadow:0 8px 26px #172b4d0a}.icon{display:grid;place-items:center;width:46px;height:46px;margin-bottom:16px;border-radius:50%;background:#f5e9ec;color:var(--maroon);font-size:1.3rem}.card h3{margin:0 0 8px;color:var(--navy);font:700 1.25rem Georgia,serif}.card p{margin:0;color:var(--muted);font-size:.94rem}.card a{display:inline-block;margin-top:15px;color:var(--maroon);font-weight:700;font-size:.9rem}
+        .visit{padding:54px 0;background:var(--maroon);color:white}.visit-row{display:flex;align-items:center;justify-content:space-between;gap:24px}.visit h2{color:white;margin:0;font-size:clamp(1.8rem,3vw,2.5rem)}.visit p{margin:8px 0 0;color:#f1dfe4}footer{padding:34px 0 24px;background:#12233e;color:#d7dfeb;font-size:.86rem}footer .wrap{display:block}.footer-layout{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:start;gap:30px}.footer-contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;font-style:normal}.footer-contact a,.footer-contact p{display:flex;align-items:flex-start;gap:10px;margin:0;color:#d7dfeb}.footer-contact a:hover{color:white}.footer-contact svg{width:18px;height:18px;flex:0 0 18px;margin-top:3px;fill:currentColor}.footer-bottom{margin-top:22px;padding-top:16px;border-top:1px solid #ffffff2b}.footer-bottom p{margin:0}.social-links{display:flex;align-items:center;gap:10px}.social-links a{display:grid;place-items:center;width:40px;height:40px;border:1px solid #ffffff55;border-radius:50%;color:#fff}.social-links a:hover,.social-links a:focus-visible{background:var(--maroon);border-color:var(--maroon)}.social-links svg{width:19px;height:19px;fill:currentColor}
+        [data-page]{display:none}[data-page].active-page{display:block}.contact{padding:68px 0;background:var(--cream)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.form-card{padding:26px;background:#fff;border:1px solid #e7e9ed;border-radius:6px;box-shadow:0 8px 26px #172b4d0a}.form-card h3{margin:0 0 6px;color:var(--navy);font:700 1.4rem Georgia,serif}.form-card>p{margin:0 0 18px;color:var(--muted);font-size:.92rem}.field{display:grid;gap:6px;margin-bottom:14px}.field label{color:var(--navy);font-size:.88rem;font-weight:700}.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid #cfd5df;border-radius:4px;font:inherit}.field textarea{min-height:100px;resize:vertical}.form-card button{border:0;cursor:pointer;font:inherit;font-weight:700}.form-note{margin-top:12px!important;font-size:.8rem!important}
+        .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.home-story{padding:70px 0;background:#fff}.home-story .heading{margin-bottom:28px}.home-story .lead{max-width:760px}.home-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}.home-card{padding:22px 24px;border-left:3px solid var(--maroon);background:var(--cream)}.home-card h3{margin:0 0 8px;color:var(--navy);font:700 1.2rem Georgia,serif}.home-card p{margin:0;color:var(--muted);font-size:.94rem}.journey{padding:72px 0;background:#fff}.journey .heading,.faq .heading{max-width:760px}.journey-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.journey-card{padding:24px;border-top:3px solid var(--maroon);background:var(--cream)}.journey-card h3,.faq-card h3{margin:0 0 8px;color:var(--navy);font:700 1.2rem Georgia,serif}.journey-card p,.faq-card p{margin:0;color:var(--muted);font-size:.94rem}.school-info{padding:72px 0;background:var(--cream)}.school-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.detail-card{padding:24px;background:#fff;border:1px solid #e7e9ed;border-radius:6px}.detail-card h3{margin:0 0 14px;color:var(--navy);font:700 1.35rem Georgia,serif}.detail-card h4{margin:22px 0 8px;color:var(--navy);font:700 1.05rem Georgia,serif}.table-wrap{overflow-x:auto}.info-table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}.info-table th,.info-table td{padding:11px 10px;border-bottom:1px solid #e7e9ed;vertical-align:top}.info-table th{color:var(--navy);font-weight:700}.draft-note,.fee-note{margin:14px 0 0;color:var(--muted);font-size:.84rem}.draft-note{padding:10px 12px;border-left:3px solid var(--gold);background:#fbf8f1}.fee-note strong{color:var(--navy)}.approach{padding:72px 0;background:var(--cream)}.approach .heading{max-width:760px}.faq{margin-top:54px}.faq-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.faq-card{padding:22px;background:#fff;border:1px solid #e7e9ed;border-radius:6px}
+        @media(max-width:720px){.wrap{width:calc(100% - 34px)}.top .wrap{justify-content:center}.top .wrap span:last-child{display:none}.nav{position:relative;min-height:68px}.menu-toggle{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #d8dce4;border-radius:4px;background:white;color:var(--navy);cursor:pointer}.menu-toggle svg{width:22px;height:22px;fill:currentColor}.menu-toggle:focus-visible,.links a:focus-visible{outline:2px solid var(--maroon);outline-offset:3px}.links{display:none;position:absolute;top:100%;left:0;right:0;z-index:4;align-items:stretch;gap:0;padding:8px 17px 16px;background:white;border:1px solid #e9ebef;box-shadow:0 10px 18px #172b4d18}.links.open{display:flex;flex-direction:column}.links>a:not(.btn){display:block;padding:10px 0}.links .btn{margin-top:8px;padding:10px 13px;font-size:.84rem}.hero{min-height:525px;background-position:58% center}.hero-copy{padding:68px 0}.intro-grid{grid-template-columns:1fr;gap:32px}.cards,.contact-grid,.home-cards,.journey-grid,.faq-grid,.school-info-grid{grid-template-columns:1fr}.visit-row{align-items:flex-start;flex-direction:column}.footer-layout{grid-template-columns:1fr;gap:20px}.footer-contact{grid-template-columns:1fr}.social-links{flex-wrap:wrap}}
+        @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    </style>
+</head>
+<body>
+    <div class="top"><div class="wrap"><span>Welcome to Whetstone Academy</span><span>Questions? <a href="mailto:admissions@whetstoneacademy.edu">Contact admissions</a></span></div></div>
+    <header><div class="wrap nav">
+        <a class="brand" href="#home" aria-label="Whetstone Academy home"><span class="crest" aria-hidden="true">W</span><span>Whetstone Academy<small>Learn · Lead · Belong</small></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="Open navigation menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg></button>
+        <nav class="links" id="main-menu" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Us</a><a href="#schedule-fees">Schedule &amp; Fees</a><a href="#contact">Contact</a><a class="btn" href="#contact">Plan a Visit</a></nav>
+    </div></header>
+    <main>
+        <section class="hero" id="home" data-page="home"><div class="wrap"><div class="hero-copy">
+            <div class="eyebrow">A place to grow into your best</div>
+            <h1>Big questions.<br>Bright futures.</h1>
+            <p>At Whetstone Academy, every student is known, challenged, and encouraged to make a difference—in the classroom and beyond.</p>
+            <div class="actions"><a class="btn" href="#about">Discover Whetstone</a><a class="btn light" href="#programs">Explore programs</a></div>
+            <div class="promise"><strong>Curious minds. Kind hearts.</strong><br>A community where every student belongs.</div>
+        </div></div></section>
+        <section class="home-story" data-page="home"><div class="wrap">
+            <div class="heading"><div class="eyebrow">Learning with purpose</div><h2>A strong start for every learner.</h2><p class="lead">From the early years through primary school, students build the knowledge, confidence, and habits that help them take on new challenges. Whetstone Academy brings learning and belonging together, so children can grow as capable students and thoughtful members of their community.</p></div>
+            <div class="home-cards">
+                <article class="home-card"><h3>Build strong foundations</h3><p>Reading, writing, mathematics, and communication give students tools to understand new ideas and share what they know.</p></article>
+                <article class="home-card"><h3>Stay curious</h3><p>Questions, discussion, and hands-on exploration help children connect what they learn in class with the world around them.</p></article>
+                <article class="home-card"><h3>Grow together</h3><p>Kindness, responsibility, and teamwork help create a school community where students can contribute and feel that they belong.</p></article>
+            </div>
+        </div></section>
+        <section class="programs" data-page="home"><div class="wrap">
+            <div class="heading"><div class="eyebrow">A whole-school experience</div><h2>Space to discover what you enjoy.</h2><p class="lead">Learning is not limited to one subject or one way of showing what you know. Students can explore ideas, make things, work with classmates, and discover the interests that motivate them.</p></div>
+            <div class="cards">
+                <article class="card"><div class="icon" aria-hidden="true">⌁</div><h3>Think and question</h3><p>Exploring a question from more than one angle helps students practise curiosity, reasoning, and the confidence to share their ideas.</p></article>
+                <article class="card"><div class="icon" aria-hidden="true">♫</div><h3>Create and express</h3><p>Creative experiences give children ways to experiment, communicate, and appreciate different forms of expression.</p></article>
+                <article class="card"><div class="icon" aria-hidden="true">◎</div><h3>Take part and belong</h3><p>Working and learning alongside others helps students practise cooperation, respect, and responsibility in a shared community.</p></article>
+            </div>
+        </div></section>
+        <section class="intro" id="about" data-page="about"><div class="wrap intro-grid">
+            <div><div class="eyebrow" style="color:var(--maroon)">More than a school</div><h2>Rooted in community.<br>Ready for what’s next.</h2><p>We pair meaningful academic challenge with the care and support students need to thrive. With dedicated teachers, hands-on learning, and a welcoming campus, Whetstone is where potential becomes purpose.</p></div>
+            <div class="stats" aria-label="School highlights"><div class="stat"><strong>1:12</strong><span>Teacher-to-student ratio</span></div><div class="stat"><strong>20+</strong><span>Clubs and activities</span></div><div class="stat"><strong>Every</strong><span>Student known and supported</span></div><div class="stat"><strong>One</strong><span>Connected community</span></div></div>
+        </div></section>
+        <section class="programs" id="programs" data-page="about"><div class="wrap">
+            <div class="heading"><div class="eyebrow">Learning without limits</div><h2>Find your next great thing.</h2><p class="lead">A rich school experience makes room for discovery—in every subject, on every stage, and across the whole community.</p></div>
+            <div class="cards">
+                <article class="card"><div class="icon" aria-hidden="true">✦</div><h3>Academic discovery</h3><p>Build strong foundations, ask bold questions, and connect classroom learning to the world around you.</p><a href="mailto:admissions@whetstoneacademy.edu">Explore learning →</a></article>
+                <article class="card"><div class="icon" aria-hidden="true">♫</div><h3>Arts &amp; expression</h3><p>Make, perform, and find your voice through opportunities in music, visual arts, theatre, and more.</p><a href="mailto:admissions@whetstoneacademy.edu">Explore the arts →</a></article>
+                <article class="card"><div class="icon" aria-hidden="true">◎</div><h3>Teams &amp; belonging</h3><p>Try something new, grow together, and celebrate the many ways to contribute and belong.</p><a href="mailto:admissions@whetstoneacademy.edu">Get involved →</a></article>
+            </div>
+        </div></section>
+        <section class="journey" data-page="about"><div class="wrap">
+            <div class="heading"><div class="eyebrow">A journey that grows with your child</div><h2>From first steps to new challenges.</h2><p class="lead">The school’s listed grade range includes Play Group, PP1, PP2, and Grades 1–6. Each stage brings new opportunities to practise skills, build relationships, and grow in independence.</p></div>
+            <div class="journey-grid">
+                <article class="journey-card"><h3>Early years</h3><p>Play Group, PP1, and PP2 are important years for developing language, early literacy and numeracy, social confidence, and curiosity. Encouragement and a sense of security help children feel ready to explore and learn.</p></article>
+                <article class="journey-card"><h3>Primary learning</h3><p>Across Grades 1–6, students continue to strengthen core skills while learning to connect ideas, explain their thinking, and take on more responsibility for their work and relationships.</p></article>
+                <article class="journey-card"><h3>Ready for what’s next</h3><p>As children progress, they benefit from practice, feedback, and opportunities to reflect on their growth. The goal is to help each learner approach new experiences with confidence and care for others.</p></article>
+            </div>
+        </div></section>
+        <section class="school-info" id="schedule-fees" data-page="about"><div class="wrap">
+            <div class="heading"><div class="eyebrow">Plan your school day</div><h2>Schedule &amp; fees</h2><p class="lead">Use this simple outline to review the school-day rhythm and compare the two fee levels. Replace the bracketed fields with confirmed information before publishing.</p></div>
+            <div class="school-info-grid">
+                <article class="detail-card">
+                    <h3>Sample daily schedule</h3>
+                    <div class="table-wrap"><table class="info-table">
+                        <caption class="sr-only">Daily schedule template</caption>
+                        <thead><tr><th scope="col">Part of the day</th><th scope="col">Time</th></tr></thead>
+                        <tbody>
+                            <tr><td>Arrival &amp; morning welcome</td><td>[Add start and end time]</td></tr>
+                            <tr><td>Morning lessons</td><td>[Add start and end time]</td></tr>
+                            <tr><td>Break &amp; lunch</td><td>[Add start and end time]</td></tr>
+                            <tr><td>Afternoon learning</td><td>[Add start and end time]</td></tr>
+                            <tr><td>Dismissal</td><td>[Add time]</td></tr>
+                        </tbody>
+                    </table></div>
+                    <p class="draft-note">Draft schedule: update the times and activities to match the school timetable.</p>
+                    <h4>Activity schedule</h4>
+                    <div class="table-wrap"><table class="info-table">
+                        <caption class="sr-only">Activity schedule template</caption>
+                        <thead><tr><th scope="col">Activity</th><th scope="col">Day(s)</th><th scope="col">Time</th></tr></thead>
+                        <tbody>
+                            <tr><td>Swimming</td><td>[Add day(s)]</td><td>[Add time]</td></tr>
+                            <tr><td>Scouts</td><td>[Add day(s)]</td><td>[Add time]</td></tr>
+                            <tr><td>Drama</td><td>[Add day(s)]</td><td>[Add time]</td></tr>
+                            <tr><td>Music</td><td>[Add day(s)]</td><td>[Add time]</td></tr>
+                            <tr><td>Football</td><td>[Add day(s)]</td><td>[Add time]</td></tr>
+                        </tbody>
+                    </table></div>
+                    <p class="draft-note">Draft activity schedule: update the days and times before publishing.</p>
+                </article>
+                <article class="detail-card">
+                    <h3>Tuition fee structure</h3>
+                    <div class="table-wrap"><table class="info-table">
+                        <caption class="sr-only">Fee structure template by school level</caption>
+                        <thead><tr><th scope="col">Level</th><th scope="col">Classes</th><th scope="col">Fee</th></tr></thead>
+                        <tbody>
+                            <tr><td>Early years / Kindergarten</td><td>Play Group, PP1, PP2</td><td>KSh [Add amount]<br>[Add billing period]</td></tr>
+                            <tr><td>Primary</td><td>Grades 1–6</td><td>KSh [Add amount]<br>[Add billing period]</td></tr>
+                        </tbody>
+                    </table></div>
+                    <p class="fee-note"><strong>Other charges, if applicable:</strong> [Add details for items such as meals, transport, or materials—or state “None”.]</p>
+                    <p class="draft-note">Draft fee structure: confirm amounts, billing periods, and any additional costs before publishing.</p>
+                </article>
+            </div>
+        </div></section>
+        <section class="approach" data-page="about"><div class="wrap">
+            <div class="heading"><div class="eyebrow">The Whetstone approach</div><h2>More than what happens in a lesson.</h2><p class="lead">A meaningful education supports the whole child. Our approach brings academic growth together with encouragement, creativity, and strong relationships between students, teachers, and families.</p></div>
+            <div class="cards">
+                <article class="card"><div class="icon" aria-hidden="true">◎</div><h3>Room to be known</h3><p>Children learn in different ways and at different paces. A supportive school community pays attention to each learner’s strengths, listens to their questions, and encourages them to keep trying when work feels challenging.</p></article>
+                <article class="card"><div class="icon" aria-hidden="true">✦</div><h3>Learning by doing</h3><p>Students benefit from opportunities to practise ideas, work with others, and explain their thinking. These experiences can turn new concepts into understanding and help build confidence for the next step.</p></article>
+                <article class="card"><div class="icon" aria-hidden="true">♡</div><h3>Partnership with families</h3><p>Families are important partners in a child’s education. Open communication and shared encouragement help connect the work of home and school as students grow in confidence, independence, and care for others.</p></article>
+            </div>
+        </div></section>
+        <section class="visit" id="contact" data-page="contact"><div class="wrap visit-row"><div><h2>Your story has a place at Whetstone.</h2><p>Come see what learning and belonging look like here.</p></div><a class="btn light" href="#contact-forms">Contact admissions&nbsp; →</a></div></section>
+        <section class="contact" id="contact-forms" data-page="contact"><div class="wrap">
+            <div class="heading"><div class="eyebrow">We’re here to help</div><h2>Contact &amp; applications</h2><p class="lead">Ask a question, plan a visit, or request application information from our admissions team.</p></div>
+            <div class="contact-grid">
+                <form class="form-card email-form"><h3>Send us a message</h3><p>We’ll help with questions about Whetstone Academy.</p>
+                    <div class="field"><label for="contact-name">Your name</label><input id="contact-name" name="Name" autocomplete="name" required></div>
+                    <div class="field"><label for="contact-email">Email address</label><input id="contact-email" name="Email" type="email" autocomplete="email" required></div>
+                    <div class="field"><label for="contact-topic">What can we help with?</label><select id="contact-topic" name="Topic"><option>General question</option><option>Schedule a visit</option><option>Admissions</option></select></div>
+                    <div class="field"><label for="contact-message">Message</label><textarea id="contact-message" name="Message" required></textarea></div>
+                    <button class="btn" type="submit">Email admissions</button><p class="form-note">Your email app will open with your message addressed to admissions.</p>
+                </form>
+                <form class="form-card email-form"><h3>Application inquiry</h3><p>Request information to begin the application process.</p>
+                    <div class="field"><label for="student-name">Student’s name</label><input id="student-name" name="Student name" required></div>
+                    <div class="field"><label for="guardian-name">Parent or guardian</label><input id="guardian-name" name="Parent or guardian" required></div>
+                    <div class="field"><label for="application-email">Parent or guardian email</label><input id="application-email" name="Email" type="email" autocomplete="email" placeholder="name@example.com" pattern="[^\s@]+@[^.\s@]+(?:\.[^.\s@]+)+" title="Enter an email address in the format name@example.com." required></div>
+                    <div class="field"><label for="grade">Grade of interest</label><select id="grade" name="Grade of interest" required><option value="">Select a grade</option><option>Play Group</option><option>PP1</option>
+                        <option>PP2</option><option>Grade 1</option>
+                        <option>Grade 2</option><option>Grade 3</option>
+                        <option>Grade 4</option><option>Grade 5</option>
+                        <option>Grade 6</option></select></div>
+                    <div class="field"><label for="application-message">Additional information</label><textarea id="application-message" name="Additional information"></textarea></div>
+                    <button class="btn" type="submit">Request application information</button><p class="form-note">This inquiry is not a formal application. Admissions will follow up with next steps.</p>
+                </form>
+            </div>
+            <section class="faq" aria-labelledby="family-questions">
+                <div class="heading"><div class="eyebrow">A helpful place to start</div><h2 id="family-questions">Questions from families</h2><p class="lead">If you are exploring Whetstone Academy, the admissions team can help you understand the next step for your child.</p></div>
+                <div class="faq-grid">
+                    <article class="faq-card"><h3>How do I begin an inquiry?</h3><p>Use the application inquiry form above and include the student’s name, your contact details, and the grade you are interested in. Admissions can then follow up with more information.</p></article>
+                    <article class="faq-card"><h3>Is the inquiry a formal application?</h3><p>No. The form is a request for information and is not a formal application. The admissions team will share next steps after receiving your inquiry.</p></article>
+                    <article class="faq-card"><h3>Can I ask to visit the school?</h3><p>Choose “Schedule a visit” in the message form or call the school. The admissions team can respond to your request and discuss arrangements.</p></article>
+                    <article class="faq-card"><h3>Which grade should I select?</h3><p>The form lists Play Group, PP1, PP2, and Grades 1–6. If you are unsure which option fits, send a general question and ask admissions for guidance.</p></article>
+                </div>
+            </section>
+        </div></section>
+    </main>
+    <footer><div class="wrap">
+        <div class="footer-layout">
+            <a class="brand" href="#home"><span class="crest" aria-hidden="true">W</span><span>Whetstone Academy<small>Learn · Lead · Belong</small></span></a>
+            <address class="footer-contact">
+                <a href="tel:+254725986574"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.5.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17.9 17.9 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.5 1 1 0 0 1-.2 1z"/></svg><span>+254 725 986 574</span></a>
+                <a href="mailto:admissions@whetstoneacademy.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm9 8L3.5 7h17zM3 17h18V8.5l-8.4 5.6a1 1 0 0 1-1.2 0L3 8.5z"/></svg><span>admissions@whetstoneacademy.edu</span></a>
+                <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-1.179827%2C36.905652" target="_blank" rel="noopener noreferrer" aria-label="Get directions to Whetstone Academy in Google Maps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 10a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg><span>Kamiti, Kenya · Get directions</span></a>
+                <p><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zm2 2v3h14V6zm0 5v7h14v-7zm2 2h10v2H7z"/></svg><span>P.O. Box 65526-00607, Kamiti, Kenya</span></p>
+            </address>
+            <nav class="social-links" aria-label="Contact and social media">
+                <a href="https://wa.me/254725986574" target="_blank" rel="noopener noreferrer" aria-label="Chat with Whetstone Academy on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.7 9.7 0 0 0-8.3 14.7L2.4 22l5.5-1.3A9.8 9.8 0 1 0 12 2zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-3.3.8.9-3.2-.2-.3A8 8 0 1 1 12 19.8zm4.4-6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8.9-.3.2-.5.1a6.6 6.6 0 0 1-1.9-1.2 7.1 7.1 0 0 1-1.3-1.6c-.1-.2 0-.3.1-.4l.4-.5.2-.4v-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.4a9 9 0 0 0 3.5 3.1c.5.2.9.4 1.2.5.5.2 1 .2 1.4.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1s-.2-.1-.4-.2z"/></svg></a>
+                <a href="https://www.facebook.com/profile.php?id=100080796992549" target="_blank" rel="noopener noreferrer" aria-label="Visit Whetstone Academy on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8z"/></svg></a>
+                <a href="https://www.instagram.com/max_well._.67/" target="_blank" rel="noopener noreferrer" aria-label="Visit Whetstone Academy on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-3a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.5l7.3-8.4L2 2h6.5l4.4 6.8L18.9 2zm-1.1 18h1.7L7.5 3.9H5.7L17.8 20z"/></svg></a>
+            </nav>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Whetstone Academy · A community for curious minds.</p>
+        </div>
+    </div></footer>
+    <script>
+        function showPage(){
+            const hash=location.hash||'#home';
+            const page=hash==='#about'||hash==='#programs'||hash==='#schedule-fees'?'about':hash==='#contact'||hash==='#contact-forms'?'contact':'home';
+            document.querySelectorAll('[data-page]').forEach(section=>section.classList.toggle('active-page',section.dataset.page===page));
+            const target=document.getElementById(hash.slice(1));
+            if(target&&target.dataset.page===page) target.scrollIntoView({behavior:'smooth',block:'start'});
+            else window.scrollTo(0,0);
+        }
+        window.addEventListener('hashchange',showPage);
+        showPage();
+        const menuToggle=document.querySelector('.menu-toggle');
+        const mainMenu=document.getElementById('main-menu');
+        function closeMenu(){
+            menuToggle.setAttribute('aria-expanded','false');
+            menuToggle.setAttribute('aria-label','Open navigation menu');
+            mainMenu.classList.remove('open');
+        }
+        menuToggle.addEventListener('click',()=>{
+            const isOpen=menuToggle.getAttribute('aria-expanded')==='true';
+            menuToggle.setAttribute('aria-expanded',String(!isOpen));
+            menuToggle.setAttribute('aria-label',isOpen?'Open navigation menu':'Close navigation menu');
+            mainMenu.classList.toggle('open',!isOpen);
+        });
+        mainMenu.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
+        document.addEventListener('keydown',event=>{if(event.key==='Escape') closeMenu();});
+        document.querySelectorAll('.email-form').forEach(form=>form.addEventListener('submit',event=>{
+            event.preventDefault();
+            const body=[...new FormData(form)].map(([name,value])=>`${name}: ${value}`).join('\n');
+            location.href=`mailto:admissions@whetstoneacademy.edu?subject=${encodeURIComponent(form.querySelector('h3').textContent)}&body=${encodeURIComponent(body)}`;
+        }));
+    </script>
+</body>
+</html>
+
+    
